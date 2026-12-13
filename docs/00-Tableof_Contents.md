@@ -24,7 +24,7 @@ AetherCode Academy ၏ C# Programming အခြေခံသင်ရိုးဖ
 
 | အခန်း | သင်ခန်းစာ | အဓိကလေ့လာမည့်အကြောင်းအရာ | အခြေအနေ |
 | --- | --- | --- | --- |
-| Chapter 1 | Programming၊ C# နှင့် .NET မိတ်ဆက် | Algorithm၊ Source Code၊ Compiler၊ CLR၊ SDK နှင့် Runtime | စီစဉ်ထားဆဲ |
+| Chapter 1 | [Programming၊ C# နှင့် .NET မိတ်ဆက်](./01-Chapter%201.md) | Algorithm၊ Source Code၊ Compiler၊ CLR၊ SDK နှင့် Runtime | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 2 | Development Environment ပြင်ဆင်ခြင်း | .NET 10 SDK၊ Visual Studio 2026၊ dotnet CLI နှင့် global.json | စီစဉ်ထားဆဲ |
 | Chapter 3 | ပထမဆုံး Console Application တည်ဆောက်ခြင်း | Solution၊ Project၊ Program.cs၊ Main၊ Top-level Statements၊ Build / Run | စီစဉ်ထားဆဲ |
 | Chapter 4 | Variables၊ Constants နှင့် Data Types | int၊ long၊ decimal၊ double၊ bool၊ char၊ string၊ var၊ const | စီစဉ်ထားဆဲ |
