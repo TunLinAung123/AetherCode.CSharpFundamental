@@ -105,6 +105,89 @@ User Management Application တစ်ခုကို Console UI ဖြင့် 
 | Chapter 33၊ 35–38 — Projects၊ DI၊ Validation၊ Layers၊ Tests | Chapter 4–7၊ 24–34၊ 86–89 — API Structure၊ Services၊ Validation၊ Testing |
 | Chapter 39–40 — Final Project နှင့် Readiness | AuthCourse Chapter 1 မှ အစဉ်လိုက် စတင်ရန် |
 
+## TikTok Photo Slide — သင်ကြားမှုပုံစံ
+
+ဤ Course ကို Video Tutorial မလိုအပ်ဘဲ TikTok Photo Slide များကို အစဉ်လိုက် Swipe လုပ်ရင်း ကိုယ်တိုင် Code ရေးနိုင်သော Step-by-Step Course အဖြစ်လည်း ပြင်ဆင်မည်။ GitHub Chapter သည် မူရင်းအပြည့်အစုံဖြစ်ပြီး Photo Slide သည် လက်တွေ့လိုက်လုပ်နိုင်သော သင်ခန်းစာဖြစ်မည်။ အတိုချုပ်ကြော်ညာသက်သက် မဟုတ်ပါ။
+
+### Chapter တစ်ခုစီအတွက် ထုတ်ပေးမည့်အရာ
+
+- GitHub Chapter — Theory၊ Runnable Examples၊ Code Explanation၊ Exercises၊ Expected Output၊ Common Mistakes၊ Official References။
+- TikTok Photo Slide Script — Slide နံပါတ်၊ Slide ပေါ်တင်မည့် စာသား၊ Code / Command၊ Screenshot သို့မဟုတ် Visual လမ်းညွှန်၊ Expected Output။
+- TikTok Caption — Chapter / Part နံပါတ်၊ သင်ယူရမည့်အကြောင်းအရာ၊ လေ့ကျင့်ခန်း၊ GitHub Chapter Link နှင့် သက်ဆိုင်ရာ Hashtags။
+- Photo Slide Script နှင့် Caption ကို Chapter Markdown ဖိုင်၏ နောက်ဆုံးပိုင်းတွင် သီးခြား Heading ဖြင့် ထည့်မည်။ Folder အသစ်မဖန်တီးဘဲ AuthCourse ပုံစံကို ထိန်းထားမည်။
+
+### Photo Slide တစ်စုံ၏ အခြေခံအစီအစဉ်
+
+| Slide | သင်ကြားမည့်အကြောင်းအရာ |
+| --- | --- |
+| 01 | Cover / Lesson Title — Chapter၊ Part၊ သင်ယူရမည့်ရလဒ် |
+| 02 | Concept — နားလည်လွယ်သော ရှင်းလင်းချက် |
+| 03 | Setup — ဖွင့်ရမည့် Project၊ File၊ Menu သို့မဟုတ် Command |
+| 04–06 | Code Along — အဆင့်လိုက် Code ရေးခြင်း၊ Add / Replace / Create ဟု အတိအကျဖော်ပြခြင်း |
+| 07 | Run & Verify — Run နည်း၊ မျှော်မှန်းရလဒ် |
+| 08 | Common Mistake — ဖြစ်လေ့ရှိသော အမှားနှင့် ဖြေရှင်းနည်း |
+| 09 | Try It Yourself — ကိုယ်တိုင် ပြောင်းရေးရမည့် Exercise |
+| 10 | Recap / Next Lesson — အဖြေစစ်ရန် GitHub နှင့် နောက်သင်ခန်းစာ |
+
+ဒီအစီအစဉ်သည် Template ဖြစ်ပြီး Slide အရေအတွက်ကို Chapter အလိုက် ပြောင်းလဲနိုင်သည်။ Theory-only Chapter တွင် Code ကို အတင်းမထည့်ဘဲ လက်တွေ့စဉ်းစားရမည့် ဥပမာနှင့် Exercise ထည့်မည်။ Practical Chapter တစ်ခုကို Post တစ်ခုထဲ အတင်းထည့်မည့်အစား Part A / B / C အဖြစ် ခွဲမည်။ Post တစ်ခုလျှင် ၆–၁၀ Slides ခန့်ကို Design Target အဖြစ်ထားမည် (Platform Limit ဟု မဆိုလိုပါ)။
+
+### Slide Design နှင့် Code Readability
+
+- 1080 × 1920 px (9:16) ကို Design Canvas အဖြစ်သတ်မှတ်ပြီး Mobile Screen တွင် စမ်းဖတ်မည်။ App UI ဖုံးနိုင်သော ထောင့်များနှင့် အောက်ခြေတွင် အရေးကြီးစာသား မထားပါ။
+- AetherCode Logo၊ Deep Navy / Cyan၊ Chapter / Part / Slide Number ကို တစ်သမတ်တည်း သုံးမည်။
+- Slide တစ်ခုတွင် အဓိက Concept တစ်ခုသာ ထားမည်။ Myanmar Unicode နှင့် Monospace Code Font သုံးမည်။
+- Code ကို ဖြစ်နိုင်သမျှ ၄–၁၀ လိုင်းခန့် ခွဲပြမည်။ Code ကို အရွယ်သေးအောင် ချုံ့မည့်အစား Slide တိုးမည်။
+- File Path၊ Code ထည့်ရမည့်နေရာ၊ ယခင် Part မှ Code လိုအပ်ချက်၊ Command Run လုပ်ရမည့် Folder ကို ရှင်းလင်းမည်။ Code အစိတ်အပိုင်းသာ ဖြစ်လျှင် သီးခြားဖော်ပြပြီး ပြည့်စုံသော Runnable Code ကို GitHub တွင် ထည့်မည်။
+- Code ရေးပြီးနောက် Build / Run / Test နည်းနှင့် Expected Output ပါမည်။ လက်တွေ့မစမ်းရသေးပါက မစမ်းရသေးကြောင်း ဖော်ပြမည်။
+- Screenshot လိုအပ်လျှင် တကယ့် IDE / Terminal Screenshot ကို သုံးမည်။ AI ဖန်တီးထားသော Code Image တွင် စာလုံး၊ Operator၊ Bracket နှင့် Indentation မှားနိုင်သဖြင့် Code ကို editable text ဖြင့် ထည့်ပြီး မတင်မီ စစ်ဆေးမည်။
+
+### Chapter အလိုက် Photo Post ခွဲမည့်အစီအစဉ်
+
+| Chapter | Photo Slide Post / လက်တွေ့လိုက်လုပ်ရမည့်အကြောင်းအရာ |
+| --- | --- |
+| 1 | Programming → Algorithm → C# → .NET; ရိုးရှင်းသော Algorithm လေ့ကျင့်ခန်း |
+| 2 | A: .NET 10 SDK နှင့် Visual Studio Setup; B: SDK စစ်ဆေးခြင်း၊ global.json |
+| 3 | A: Solution / Console Project ဖန်တီးခြင်း; B: Program.cs၊ Hello World၊ Build / Run |
+| 4 | A: Variables နှင့် Basic Types; B: Numeric Types၊ var၊ const |
+| 5 | A: Arithmetic / Assignment; B: Comparison / Logical Operators |
+| 6 | A: String Interpolation / Formatting; B: Trim၊ Split၊ String Comparison |
+| 7 | A: Console Input / Output; B: TryParse နှင့် Invalid Input |
+| 8 | A: if / else; B: switch နှင့် Pattern Matching |
+| 9 | A: for / while; B: foreach၊ do-while၊ break / continue |
+| 10 | A: Methods / Return Values; B: Parameters / Overloads / ref / out |
+| 11 | Array ဖန်တီးခြင်း၊ Index၊ Loop၊ Bounds |
+| 12 | A: List; B: Dictionary; C: HashSet နှင့် Collection ရွေးချယ်ခြင်း |
+| 13 | A: Error အမျိုးအစားများ; B: Breakpoint၊ Step၊ Watch လက်တွေ့ |
+| 14 | A: User Class; B: Object ဖန်တီးခြင်းနှင့် Methods |
+| 15 | A: Properties / Access Modifiers; B: Encapsulation / init |
+| 16 | A: Constructor; B: Primary Constructor |
+| 17 | A: Value / Reference Copying; B: Equality နှင့် Memory အခြေခံ |
+| 18 | A: Nullable Types; B: Null Checks / Null Operators |
+| 19 | Static Members၊ const နှင့် readonly နှိုင်းယှဉ်ခြင်း |
+| 20 | UserRole / UserStatus Enum နှင့် switch |
+| 21 | A: Records / with; B: Anonymous Types / Tuples |
+| 22 | A: Inheritance / override; B: Abstract / sealed / Composition |
+| 23 | A: Interface / Implementation; B: Repository Contract အခြေခံ |
+| 24 | A: Generic Methods / Classes; B: Constraints / Collection Interfaces |
+| 25 | A: Delegates / Lambda; B: Func / Action / Predicate / Events |
+| 26 | A: Where / Select / OrderBy; B: Any / FirstOrDefault / SingleOrDefault; C: Deferred Execution |
+| 27 | A: try / catch / finally; B: throw၊ Custom Exceptions နှင့် Expected Failures |
+| 28 | A: IDisposable / using; B: IAsyncDisposable / await using |
+| 29 | A: UTC / DateTimeOffset / TimeSpan; B: DateOnly / Guid / TimeProvider |
+| 30 | A: File / Path; B: JSON Serialize / Deserialize |
+| 31 | A: Task / async / await; B: Task.WhenAll၊ I/O နှင့် Common Mistakes |
+| 32 | A: CancellationToken; B: Timeout / Propagation / Async Errors |
+| 33 | A: Namespace / Class Library; B: Project Reference / NuGet |
+| 34 | A: Attributes; B: Custom Attribute / Reflection အခြေခံ |
+| 35 | A: Manual DI / Constructor Injection; B: DI Container; C: Lifetime / Scope |
+| 36 | A: Request / Response DTO; B: Validation; C: Result Types / Mapping |
+| 37 | A: Repository Interface / Implementation; B: Service Layer; C: Console UI နှင့် Composition Root |
+| 38 | A: xUnit / Arrange-Act-Assert; B: Fake Repository / Edge Cases |
+| 39 | A: Project Setup / Models; B: Repository / Add / List; C: Search / Update / Deactivate; D: Service / Validation / DI; E: JSON / Async Persistence; F: Unit Tests / Final Run |
+| 40 | A: Console မှ Web API သို့; B: AuthCourse Readiness Exercise |
+
+အထက်ပါ ခွဲခြားမှုသည် စီစဉ်ထားသော Publishing Roadmap ဖြစ်ပြီး အမှန်တကယ် Chapter ရေးသားချိန်တွင် Code ဖတ်ရလွယ်ကူမှုနှင့် လက်တွေ့လုပ်ဆောင်နိုင်မှုအပေါ် မူတည်၍ Part များ ထပ်ခွဲနိုင်သည်။ Chapter နံပါတ် 1–40 ကို မပြောင်းလဲပါ။
+
 ## Repository File Structure
 
 AuthCourse နှင့် တူညီသော File Naming နှင့် Folder Structure ကို အသုံးပြုမည်။ အောက်ပါ Structure သည် စီစဉ်ထားသော ပုံစံဖြစ်ပြီး Chapter နှင့် Source Code များကို သက်ဆိုင်ရာအဆင့်ရောက်မှ ထည့်သွင်းမည်။
