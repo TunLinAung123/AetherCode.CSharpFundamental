@@ -7,10 +7,14 @@ AetherCode Academy ၏ C# Programming အခြေခံသင်ရိုးဖ
 - Language — Myanmar with English Technical Terminology
 - Level — Absolute Beginner to Intermediate Foundation
 - Technology — C# 14 / .NET 10 (net10.0)
-- Development Tools — Visual Studio 2026 နှင့် .NET CLI
+- Development Tools — Visual Studio 2026 Community (GUI-first); .NET CLI (optional)
 - Practical Application — Console Application
 - Prerequisites — အခြေခံကွန်ပျူတာအသုံးပြုတတ်ရန်သာ လိုအပ်သည်။ Programming၊ SQL နှင့် Web API အတွေ့အကြုံ မလိုအပ်ပါ။
 - Chapter စုစုပေါင်း — 40
+
+## သင်ကြားမှုပုံစံ — GUI-first, Code-focused, CLI-optional
+
+Visual Studio GUI ဖြင့် Project ဖန်တီးခြင်း၊ Source File ထည့်ခြင်း၊ Build၊ Run နှင့် Debug လုပ်ခြင်းကို အဓိက သင်ကြားမည်။ Console Application ကို C# Logic လေ့ကျင့်ရန် ဆက်သုံးမည်။ Console Output နှင့် CLI Command သည် မတူပါ။ CLI သို့မဟုတ် Git Clone မသိလည်း မူလသင်ခန်းစာအတိုင်း လိုက်လုပ်နိုင်သည်။ CLI command များကို optional မှတ်စုအဖြစ်သာ ထည့်မည်။ NuGet Package Manager၊ Project References၊ Test Explorer တို့ကိုလည်း GUI ဖြင့် ဦးစားပေးမည်။
 
 ## ဖတ်ရှုလေ့လာရန် လမ်းညွှန်
 
@@ -25,8 +29,8 @@ AetherCode Academy ၏ C# Programming အခြေခံသင်ရိုးဖ
 | အခန်း | သင်ခန်းစာ | အဓိကလေ့လာမည့်အကြောင်းအရာ | အခြေအနေ |
 | --- | --- | --- | --- |
 | Chapter 1 | [Programming၊ C# နှင့် .NET မိတ်ဆက်](./01-Chapter%201.md) | Algorithm၊ Source Code၊ Compiler၊ CLR၊ SDK နှင့် Runtime | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 2 | [Development Environment ပြင်ဆင်ခြင်း](./02-Chapter%202.md) | .NET 10 SDK၊ Visual Studio 2026၊ dotnet CLI နှင့် global.json | ဖတ်ရှုနိုင်ပြီ |
-| Chapter 3 | [ပထမဆုံး Console Application တည်ဆောက်ခြင်း](./03-Chapter%203.md) | Solution၊ Project၊ Program.cs၊ Main၊ Top-level Statements၊ Build / Run | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 2 | [Development Environment ပြင်ဆင်ခြင်း](./02-Chapter%202.md) | .NET 10 SDK၊ Visual Studio Installer၊ GUI Workspace၊ global.json (CLI optional) | ဖတ်ရှုနိုင်ပြီ |
+| Chapter 3 | [ပထမဆုံး Console Application တည်ဆောက်ခြင်း](./03-Chapter%203.md) | Visual Studio GUI၊ Solution၊ Project၊ Program.cs၊ Main၊ Top-level Statements၊ Build / Run | ဖတ်ရှုနိုင်ပြီ |
 | Chapter 4 | Variables၊ Constants နှင့် Data Types | int၊ long၊ decimal၊ double၊ bool၊ char၊ string၊ var၊ const | စီစဉ်ထားဆဲ |
 | Chapter 5 | Operators နှင့် Expressions | Arithmetic၊ Comparison၊ Logical၊ Assignment၊ precedence၊ short-circuit | စီစဉ်ထားဆဲ |
 | Chapter 6 | Strings နှင့် Text Processing | Interpolation၊ formatting၊ Trim၊ Split၊ string comparison၊ Unicode | စီစဉ်ထားဆဲ |
@@ -86,7 +90,7 @@ AetherCode Academy ၏ C# Programming အခြေခံသင်ရိုးဖ
 | Chapter 35 | Dependency Injection (DI) | Constructor injection၊ manual DI၊ Microsoft.Extensions.DependencyInjection၊ lifetimes နှင့် scopes | စီစဉ်ထားဆဲ |
 | Chapter 36 | Models၊ DTOs၊ Validation နှင့် Result Types | Request / Response records၊ mapping၊ input rules၊ business rules၊ typed results (application-level) | စီစဉ်ထားဆဲ |
 | Chapter 37 | Service နှင့် Repository Pattern | Separation of concerns၊ interface-based in-memory repository၊ dependency direction၊ composition root | စီစဉ်ထားဆဲ |
-| Chapter 38 | Unit Testing အခြေခံ | xUnit၊ Arrange / Act / Assert၊ fake repository၊ edge cases၊ dotnet test | စီစဉ်ထားဆဲ |
+| Chapter 38 | Unit Testing အခြေခံ | xUnit၊ Arrange / Act / Assert၊ fake repository၊ edge cases၊ Visual Studio Test Explorer (CLI optional) | စီစဉ်ထားဆဲ |
 | Chapter 39 | Final Project — User Management Console Application | Add / List / Search / Update / Deactivate users၊ enum states၊ validation၊ JSON data persistence၊ async၊ DI၊ unit tests | စီစဉ်ထားဆဲ |
 | Chapter 40 | AuthCourse သို့ ကူးပြောင်းလေ့လာခြင်း | Console → Controller → Service → Repository၊ AuthCourse prerequisites၊ API code reading၊ readiness checklist | စီစဉ်ထားဆဲ |
 
@@ -122,7 +126,7 @@ User Management Application တစ်ခုကို Console UI ဖြင့် 
 | --- | --- |
 | 01 | Cover / Lesson Title — Chapter၊ Part၊ သင်ယူရမည့်ရလဒ် |
 | 02 | Concept — နားလည်လွယ်သော ရှင်းလင်းချက် |
-| 03 | Setup — ဖွင့်ရမည့် Project၊ File၊ Menu သို့မဟုတ် Command |
+| 03 | Setup — ဖွင့်ရမည့် Project၊ File၊ Menu နှင့် Button |
 | 04–06 | Code Along — အဆင့်လိုက် Code ရေးခြင်း၊ Add / Replace / Create ဟု အတိအကျဖော်ပြခြင်း |
 | 07 | Run & Verify — Run နည်း၊ မျှော်မှန်းရလဒ် |
 | 08 | Common Mistake — ဖြစ်လေ့ရှိသော အမှားနှင့် ဖြေရှင်းနည်း |
@@ -137,17 +141,17 @@ User Management Application တစ်ခုကို Console UI ဖြင့် 
 - AetherCode Logo၊ Deep Navy / Cyan၊ Chapter / Part / Slide Number ကို တစ်သမတ်တည်း သုံးမည်။
 - Slide တစ်ခုတွင် အဓိက Concept တစ်ခုသာ ထားမည်။ Myanmar Unicode နှင့် Monospace Code Font သုံးမည်။
 - Code ကို ဖြစ်နိုင်သမျှ ၄–၁၀ လိုင်းခန့် ခွဲပြမည်။ Code ကို အရွယ်သေးအောင် ချုံ့မည့်အစား Slide တိုးမည်။
-- File Path၊ Code ထည့်ရမည့်နေရာ၊ ယခင် Part မှ Code လိုအပ်ချက်၊ Command Run လုပ်ရမည့် Folder ကို ရှင်းလင်းမည်။ Code အစိတ်အပိုင်းသာ ဖြစ်လျှင် သီးခြားဖော်ပြပြီး ပြည့်စုံသော Runnable Code ကို GitHub တွင် ထည့်မည်။
+- File Path၊ Code ထည့်ရမည့်နေရာ၊ ယခင် Part မှ Code လိုအပ်ချက်၊ GUI Menu / Button နှင့် (optional CLI အတွက်) Command Run လုပ်ရမည့် Folder ကို ရှင်းလင်းမည်။ Code အစိတ်အပိုင်းသာ ဖြစ်လျှင် သီးခြားဖော်ပြပြီး ပြည့်စုံသော Runnable Code ကို GitHub တွင် ထည့်မည်။
 - Code ရေးပြီးနောက် Build / Run / Test နည်းနှင့် Expected Output ပါမည်။ လက်တွေ့မစမ်းရသေးပါက မစမ်းရသေးကြောင်း ဖော်ပြမည်။
-- Screenshot လိုအပ်လျှင် တကယ့် IDE / Terminal Screenshot ကို သုံးမည်။ AI ဖန်တီးထားသော Code Image တွင် စာလုံး၊ Operator၊ Bracket နှင့် Indentation မှားနိုင်သဖြင့် Code ကို editable text ဖြင့် ထည့်ပြီး မတင်မီ စစ်ဆေးမည်။
+- GUI လုပ်ဆောင်ချက်တိုင်းအတွက် တကယ့် Visual Studio / Installer Screenshot ကို crop လုပ်၍ နှိပ်ရမည့် Menu နှင့် Button ကို highlight လုပ်မည်။ Terminal Screenshot သည် Console Output သို့မဟုတ် optional CLI အတွက်သာ သုံးမည်။ AI ဖန်တီးထားသော Code Image တွင် စာလုံး၊ Operator၊ Bracket နှင့် Indentation မှားနိုင်သဖြင့် Code ကို editable text ဖြင့် ထည့်ပြီး မတင်မီ စစ်ဆေးမည်။
 
 ### Chapter အလိုက် Photo Post ခွဲမည့်အစီအစဉ်
 
 | Chapter | Photo Slide Post / လက်တွေ့လိုက်လုပ်ရမည့်အကြောင်းအရာ |
 | --- | --- |
 | 1 | Programming → Algorithm → C# → .NET; ရိုးရှင်းသော Algorithm လေ့ကျင့်ခန်း |
-| 2 | A: .NET 10 SDK နှင့် Visual Studio Setup; B: SDK စစ်ဆေးခြင်း၊ global.json |
-| 3 | A: Solution / Console Project ဖန်တီးခြင်း; B: Program.cs၊ Hello World၊ Build / Run |
+| 2 | A: Visual Studio Installer နှင့် .NET 10 SDK; B: Visual Studio Start Window၊ File Explorer Workspace၊ global.json |
+| 3 | A: Visual Studio GUI ဖြင့် Solution / Console Project; B: Program.cs၊ Hello World၊ GUI Build / Run |
 | 4 | A: Variables နှင့် Basic Types; B: Numeric Types၊ var၊ const |
 | 5 | A: Arithmetic / Assignment; B: Comparison / Logical Operators |
 | 6 | A: String Interpolation / Formatting; B: Trim၊ Split၊ String Comparison |
@@ -187,6 +191,10 @@ User Management Application တစ်ခုကို Console UI ဖြင့် 
 | 40 | A: Console မှ Web API သို့; B: AuthCourse Readiness Exercise |
 
 အထက်ပါ ခွဲခြားမှုသည် စီစဉ်ထားသော Publishing Roadmap ဖြစ်ပြီး အမှန်တကယ် Chapter ရေးသားချိန်တွင် Code ဖတ်ရလွယ်ကူမှုနှင့် လက်တွေ့လုပ်ဆောင်နိုင်မှုအပေါ် မူတည်၍ Part များ ထပ်ခွဲနိုင်သည်။ Chapter နံပါတ် 1–40 ကို မပြောင်းလဲပါ။
+
+## Chapter Source Code ပြန်လည်ရယူခြင်း
+
+[README — Chapter Source Code Versions](../README.md#chapter-source-code-versions) မှ သက်ဆိုင်ရာ Chapter ၏ Commit Snapshot / ZIP ကို ရယူနိုင်သည်။ Git Clone မဖြစ်မနေ မလိုပါ။ သင်ခန်းစာကို အစမှ ကိုယ်တိုင်လိုက်ရေးလိုသူများသည် သီးခြား practice folder ကို သုံးပြီး reference snapshot နှင့် တိုက်စစ်ပါ။
 
 ## Repository File Structure
 

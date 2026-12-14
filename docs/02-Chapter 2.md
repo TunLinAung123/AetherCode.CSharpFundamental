@@ -12,7 +12,7 @@ C# Code ရေးသား၊ Build၊ Run နှင့် Debug လုပ်န
 
 - SDK၊ Runtime၊ IDE တို့၏ တာဝန်ကို ခွဲခြားနိုင်ရန်။
 - Visual Studio နှင့် .NET 10 SDK ကို တပ်ဆင်နိုင်ရန်။
-- .NET CLI ဖြင့် တပ်ဆင်ထားသော SDK များကို စစ်ဆေးနိုင်ရန်။
+- Visual Studio Installer နှင့် File Explorer ဖြင့် Development Environment ကို စစ်ဆေးနိုင်ရန်။
 - Course workspace နှင့် global.json ကို ပြင်ဆင်နိုင်ရန်။
 - SDK Version နှင့် Target Framework မတူကြောင်း နားလည်ရန်။
 
@@ -22,7 +22,8 @@ C# Code ရေးသား၊ Build၊ Run နှင့် Debug လုပ်န
 | --- | --- |
 | .NET 10 SDK | Project ဖန်တီးခြင်း၊ Build၊ Run၊ Test |
 | Visual Studio 2026 Community | Code Editor၊ Debugger၊ Project Management |
-| PowerShell | Command Line ဖြင့် SDK စစ်ဆေးခြင်း |
+| Notepad | global.json စာသားဖိုင် ပြင်ဆင်ခြင်း |
+| PowerShell (Optional) | SDK diagnostics အတွက်သာ |
 | File Explorer | Project Folder စီမံခြင်း |
 
 Visual Studio 2026 သည် .NET 10 ကို support လုပ်သည်။ Community Edition ကို ကိုယ်ပိုင်လေ့လာရေးအတွက် အသုံးပြုနိုင်သည်။ လုပ်ငန်းအဖွဲ့အစည်းများအတွက် Community license စည်းကမ်းများကို သီးခြားစစ်ဆေးရမည်။ Supported OS နှင့် hardware requirements ကို တပ်ဆင်မီ စစ်ပါ။
@@ -45,72 +46,27 @@ ASP.NET and web development workload ကို AuthCourse အတွက် ကြ
 
 Install ကိုနှိပ်၍ တပ်ဆင်ပါ။ တပ်ဆင်ပြီး Visual Studio ကို ဖွင့်နိုင်ကြောင်း စစ်ပါ။ Sign-in နှင့် license prompt များကို installer လမ်းညွှန်အတိုင်း ဆောင်ရွက်ပါ။
 
-### Step 4 — .NET 10 SDK ရှိမရှိ စစ်ခြင်း
+### Step 4 — .NET 10 SDK ရှိမရှိ GUI ဖြင့် စစ်ခြင်း
 
-PowerShell အသစ်ဖွင့်ပြီး —
+Visual Studio Installer → Modify → Individual components / Installation details တွင် .NET 10 နှင့် သက်ဆိုင်သော development components ကို စစ်ပါ။ File Explorer address bar တွင် `C:\Program Files\dotnet\sdk` ကို ဖွင့်၍ ပုံမှန် x64 installation အတွက် 10.0.xxx folder ရှိမရှိ ကြည့်နိုင်သည်။ Custom install သို့မဟုတ် အခြား architecture ဖြစ်ပါက path ကွာနိုင်သည်။ Folder ရှိခြင်းတစ်ခုတည်းက SDK selection အလုပ်လုပ်ကြောင်း မအာမခံပါ။ Chapter 3 တွင် .NET 10 ကို ရွေး၍ Build လုပ်ခြင်းဖြင့် အတည်ပြုမည်။
 
-```powershell
-dotnet --list-sdks
-```
+မရှိပါက [.NET 10 Download](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) မှ stable Windows SDK installer (x64 / Arm64) ကို ရွေး၍ တပ်ဆင်ပါ။ Runtime သက်သက် မရွေးပါနှင့်။ Visual Studio ကို ပိတ်ပြီး ပြန်ဖွင့်ပါ။
 
-10.0.xxx SDK တစ်ခုရှိပါက SDK ကို သီးခြားထပ်တပ်ဆင်ရန် မလိုပါ။ မရှိပါက [.NET 10 Download](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) စာမျက်နှာမှ Windows SDK installer (x64 သို့မဟုတ် Arm64) ကို ရွေး၍ တပ်ဆင်ပါ။ Runtime သက်သက် မရွေးပါနှင့်။ တပ်ဆင်ပြီး Terminal အသစ်ဖွင့်ကာ ထပ်စစ်ပါ။
+## 2.5 Part B — Visual Studio Start Window
 
-2026-12-13 တွင် Official Download page ၌ SDK 10.0.405 ကို တွေ့ရှိရသည်။ နောင်ဖတ်သူများသည် .NET 10 အတွက် လက်ရှိ supported servicing release ကို ရွေးပါ။ နမူနာ version နံပါတ်ကို အတိအကျတူရန် မလိုအပ်ပါ။
+Visual Studio ကို ဖွင့်ပါ။ Start Window တွင် Create a new project၊ Open a project or solution နှင့် Clone a repository စသည့် ရွေးချယ်မှုများကို တွေ့နိုင်သည်။ Git Clone မဖြစ်မနေ မလိုပါ။ Chapter 3 မှာ ကိုယ်တိုင် project အသစ်ဖန်တီးမည်။ ရှိပြီးသား reference source ကို ဖွင့်လိုပါက README မှ Chapter ZIP ရယူ၍ Extract လုပ်ပြီး .slnx ကို ဖွင့်နိုင်သည်။
 
-## 2.5 Part B — .NET CLI စစ်ဆေးခြင်း
+## 2.6 Course Workspace ဖန်တီးခြင်း — File Explorer
 
-CLI ဆိုသည်မှာ Command-line Interface ဖြစ်ပြီး dotnet command ဖြင့် .NET Tools ကို စာသားညွှန်ကြားချက်များ အသုံးပြု၍ ကိုင်တွယ်နိုင်သည်။
+1. Documents သို့မဟုတ် မိမိ Project သိမ်းမည့် folder ကို File Explorer ဖြင့် ဖွင့်ပါ။
+2. Right-click → New → Folder ဖြင့် AetherCode.CSharpFundamental ဟု အမည်ပေးပါ။ ရှိပြီးသားဆို ထပ်မဖန်တီးပါနှင့်။
+3. ထို folder ထဲတွင် src ဟု folder တစ်ခု ဖန်တီးပါ။
 
-```powershell
-dotnet --list-sdks
-dotnet --list-runtimes
-dotnet --version
-dotnet --info
-```
+ဤ folder သည် practice workspace ဖြစ်သည်။ Reference ZIP ကို ရယူထားသူများသည် သီးခြားနေရာတွင် Extract လုပ်ပါ။ GitHub repo နှင့် တိုက်ရိုက် sync လုပ်ရန် မလိုပါ။
 
-| Command | တာဝန် |
-| --- | --- |
-| dotnet --list-sdks | တွေ့ရှိနိုင်သော SDK များကို ပြသည် |
-| dotnet --list-runtimes | တွေ့ရှိနိုင်သော Runtime များကို ပြသည် |
-| dotnet --version | လက်ရှိ directory အတွက် ရွေးချယ်ထားသော SDK ကို ပြသည် |
-| dotnet --info | SDK၊ Runtime၊ OS နှင့် architecture အချက်အလက်များကို ပြသည် |
+## 2.7 global.json ဖန်တီးခြင်း — GUI
 
-နမူနာ output (စက်အလိုက် version နှင့် path ကွာနိုင်သည်) —
-
-```text
-10.0.405 [C:\Program Files\dotnet\sdk]
-11.0.101 [C:\Program Files\dotnet\sdk]
-```
-
-.NET 10 နှင့် .NET 11 တို့ကို အတူတပ်ဆင်နိုင်သည်။ Version 11 ရှိခြင်းကြောင့် Version 10 ကို ဖျက်ရန် မလိုပါ။ global.json မရှိပါက CLI သည် ပုံမှန်အားဖြင့် နောက်ဆုံး installed SDK ကို ရွေးသည်။
-
-## 2.6 Course Workspace ဖန်တီးခြင်း
-
-PowerShell တွင် မိမိ project များ သိမ်းမည့် Folder ကို ပြောင်းပါ။ အောက်ပါနမူနာသည် Documents အောက်တွင် Folder အသစ်တစ်ခု ဖန်တီးသည်။ Repository ကို clone လုပ်ထားသူများသည် အသစ်မဖန်တီးဘဲ clone လုပ်ထားသော root သို့ cd လုပ်ပါ။
-
-```powershell
-cd ([Environment]::GetFolderPath('MyDocuments'))
-mkdir AetherCode.CSharpFundamental
-cd AetherCode.CSharpFundamental
-```
-
-Folder ရှိပြီးသားဆိုလျှင် mkdir မလုပ်ဘဲ cd ဖြင့် ဝင်ပါ။ Command အားလုံးကို တစ်ကြောင်းစီ Run ပါ။
-
-```powershell
-Get-Location
-```
-
-လက်ရှိနေရာသည် AetherCode.CSharpFundamental Folder ဖြစ်ကြောင်း စစ်ပါ။ ဒီ Folder အောက်တွင် Chapter 3 မှာ Solution နှင့် src/ Console Project တည်ဆောက်မည်။
-
-## 2.7 global.json ဖန်တီးခြင်း
-
-Workspace root ထဲတွင် AuthCourse ပုံစံအတိုင်း SDK ရွေးချယ်မှုကို သတ်မှတ်မည်။ global.json ရှိပြီးသားဆိုလျှင် ထပ်ဖန်တီးခြင်းမပြုဘဲ ဖိုင်ကို စစ်ပါ။
-
-```powershell
-dotnet new globaljson --sdk-version 10.0.100 --roll-forward latestFeature
-```
-
-Generated file ကို File Explorer သို့မဟုတ် Text Editor ဖြင့် ဖွင့်ပါ။ sdk object အတွင်း allowPrerelease ကို false အဖြစ် ထည့်သွင်းပြီး အောက်ပါအတိုင်း Save ပါ။ Course repository တွင်လည်း ဤဖိုင်ကို ပြင်ဆင်ထားသည်။
+[Course global.json](../global.json) တွင်ရှိသော content ကို ကူးယူ၍ Notepad တွင် Paste လုပ်ပါ။ File → Save As → Course root ကို ရွေးပါ။ File name: global.json၊ Save as type: All files (*.*)၊ Encoding: UTF-8 သတ်မှတ်၍ Save ပါ။ ရှိပြီးသားဖိုင်ကို ဖွင့်စစ်ရုံသာ လိုပါသည်။
 
 ```json
 {
@@ -122,28 +78,11 @@ Generated file ကို File Explorer သို့မဟုတ် Text Editor �
 }
 ```
 
-| Setting | အဓိပ္ပါယ် |
-| --- | --- |
-| version | SDK အနိမ့်ဆုံး baseline 10.0.100 |
-| rollForward: latestFeature | လိုက်ဖက်သော 10.0 SDK feature band နှင့် patch များအနက် အမြင့်ဆုံးကို အသုံးပြုနိုင်စေသည် |
-| allowPrerelease: false | Preview SDK မရွေးစေရန် သတ်မှတ်သည် |
+version သည် baseline၊ latestFeature သည် လိုက်ဖက်သော 10.0 SDK feature band/patch အသစ်ကို ရွေးရန်၊ allowPrerelease false သည် preview SDK မရွေးရန် ဖြစ်သည်။ .NET 11 သို့ roll forward မလုပ်ပါ။ 10.0.100 ကို အတိအကျ ထပ်သွင်းရန် မလိုပါ။
 
-ဒီ configuration သည် 11.0 SDK သို့ roll forward မလုပ်ပါ။ 10.0.100 ကို သီးခြားတပ်ဆင်ရန်မလိုဘဲ 10.0.405 ကဲ့သို့ လိုက်ဖက်သော stable 10.0 SDK ကို သုံးနိုင်သည်။ global.json ကို လက်ရှိ directory နှင့် အထက် parent directories များတွင် CLI က ရှာဖွေသည်။
+## 2.8 Workspace စစ်ဆေးခြင်း
 
-## 2.8 SDK Version ပြန်စစ်ခြင်း
-
-```powershell
-Get-Content global.json
-dotnet --version
-```
-
-Expected example —
-
-```text
-10.0.405
-```
-
-10.0.xxx stable SDK တစ်ခု ပြသပါက Course SDK selection အဆင်ပြေသည်။ Version မတွေ့ပါက 10.0 SDK တပ်ဆင်ထားခြင်းနှင့် လက်ရှိ Folder မှန်ခြင်းကို စစ်ပါ။
+File Explorer → View → Show → File name extensions ကို ဖွင့်ပါ။ global.json.txt မဖြစ်ကြောင်း စစ်ပါ။ Workspace root တွင် global.json နှင့် src/ ရှိပါက Chapter 3 သို့ ဆက်ပါ။ .NET 10 SDK ရွေးချယ်မှုကို CLI ဖြင့် ထပ်မံစစ်လိုပါက အောက်ရှိ optional မှတ်စုကို ဖတ်နိုင်သည်။
 
 ## 2.9 SDK နှင့် Target Framework ကွာခြားချက်
 
@@ -157,40 +96,44 @@ global.json သည် Build အတွက် SDK ရွေးချယ်မှ�
 
 ## 2.10 Common Mistakes နှင့် Troubleshooting
 
-| ပြဿနာ | စစ်ဆေးဖြေရှင်းရန် |
+| ပြဿနာ | ဖြေရှင်းနည်း |
 | --- | --- |
-| dotnet is not recognized | SDK တပ်ဆင်ခြင်း၊ Terminal အသစ်ဖွင့်ခြင်း၊ Get-Command dotnet / where.exe dotnet ဖြင့် PATH စစ်ခြင်း |
-| dotnet --list-sdks တွင် 10.0 မရှိ | Runtime သက်သက်မဟုတ်ဘဲ သက်ဆိုင်ရာ architecture SDK တပ်ဆင်ထားကြောင်း စစ်ပါ |
-| dotnet --version က 11.0 ပြ | Get-Location နှင့် Get-Content global.json ဖြင့် root folder နှင့် config စစ်ပါ |
-| A compatible .NET SDK was not found | 10.0 stable SDK ရှိမရှိ၊ global.json version/rollForward မှန်မမှန် စစ်ပါ |
-| Visual Studio တွင် Console App မတွေ့ | Visual Studio Installer → Modify → .NET desktop development နှင့် .NET 10 components စစ်ပါ |
-| global.json.txt ဖြစ်နေ | File Explorer တွင် file name extensions ပြ၍ အမည်ကို global.json ဟု ပြင်ပါ |
+| Console App template မတွေ့ | Visual Studio Installer → Modify → .NET desktop development စစ်ပါ |
+| .NET 10 Framework မတွေ့ | .NET 10 SDK တပ်ဆင်ပြီး IDE ကို ပြန်ဖွင့်ပါ |
+| global.json.txt ဖြစ်နေ | File name extensions ဖွင့်ပြီး .txt ဖယ်ပါ |
+| Compatible SDK မတွေ့ | SDK 10 stable နှင့် global.json baseline စစ်ပါ |
+| Visual Studio တွင် .NET 11 ရှိ | .NET 10 ကို တွဲတပ်နိုင်သည်။ ရှိပြီးသား SDK မဖျက်ပါနှင့် |
 
 ## 2.11 Best Practices နှင့် Design Decisions
 
-- SDK ကို Official Microsoft Download page မှသာ ရယူပါ။
-- Stable SDK ကို အသုံးပြုပြီး supported security patches များ တပ်ဆင်ပါ။
-- global.json ဖြင့် developer တစ်ဦးချင်း၏ SDK ရွေးချယ်မှုကို တူညီသော major/minor version အတွင်း ထိန်းထားပါ။ latestFeature သည် patch အတိအကျတူညီမှုကို မအာမခံပါ။
-- မလိုအပ်သော Workloads များကို မတပ်ဆင်ဘဲ လိုအပ်ချိန်မှ Modify လုပ်ပါ။
-- Chapter 3 မရောက်မီ Solution/Project ကို အလျင်စလို မဖန်တီးပါနှင့်။
+- Microsoft Official Download မှသာ installer ယူပါ။ Supported stable SDK servicing updates ကို အသုံးပြုပါ။
+- Visual Studio GUI ဖြင့် အရင်လေ့လာပြီး CLI ကို လိုအပ်မှ အသုံးပြုပါ။
+- global.json နှင့် .csproj တာဝန်ကွာခြားကြောင်း မှတ်သားပါ။
 
 ## 2.12 Exercises နှင့် Completion Checklist
 
-- [ ] Visual Studio 2026 ကို ဖွင့်နိုင်သည်။
-- [ ] dotnet --list-sdks တွင် 10.0.xxx SDK ပါသည်။
-- [ ] dotnet --list-runtimes နှင့် dotnet --info ကို စမ်းပြီးပြီ။
-- [ ] Course root folder ရှိသည်။
-- [ ] global.json ကို root တွင် သိမ်းထားသည်။
-- [ ] Course root တွင် dotnet --version က 10.0.xxx ပြသည်။
+- [ ] Visual Studio 2026 ဖွင့်နိုင်သည်။
+- [ ] .NET desktop development workload နှင့် .NET 10 SDK ရှိကြောင်း စစ်ပြီးပြီ။
+- [ ] File Explorer ဖြင့် Course root နှင့် src/ ဖန်တီးပြီးပြီ။
+- [ ] global.json ကို root တွင် မှန်ကန်စွာ Save ပြီးပြီ။
 - [ ] SDK နှင့် Target Framework ကွာခြားချက်ကို ရှင်းပြနိုင်သည်။
 
-Exercise: Course Folder အပြင်နှင့် အတွင်းတွင် dotnet --version ကို Run ကြည့်ပါ။ စက်တွင် SDK တစ်မျိုးတည်းရှိလျှင် output တူနိုင်သည်။ SDK 11 ပါရှိပြီး parent global.json မရှိလျှင် output ကွာနိုင်သည်။
+Exercise: Notepad ဖြင့် global.json ဖွင့်၍ version၊ rollForward နှင့် allowPrerelease တို့ကို ရှာပါ။
 
-## 2.13 Summary
+## 2.13 Summary နှင့် Optional CLI Reference
 
-SDK သည် Development Tools များ၊ Runtime သည် execution environment ဖြစ်ပြီး Visual Studio သည် IDE ဖြစ်သည်။ .NET 10 SDK နှင့် global.json ပြင်ဆင်ပြီးလျှင် Chapter 3 တွင် Console Application တည်ဆောက်နိုင်ပြီ။
+Visual Studio၊ .NET 10 SDK နှင့် workspace အဆင်သင့်ဖြစ်ပါက Chapter 3 မှာ GUI ဖြင့် Project ဖန်တီးနိုင်ပြီ။ အောက်ပါ CLI commands များသည် diagnostics အတွက်သာ ဖြစ်ပြီး လိုက်လုပ်ရန် မလိုအပ်ပါ။
 
-Verification note: Commands နှင့် JSON configuration ကို Microsoft documentation နှင့် တိုက်ဆိုင်စစ်ဆေးထားသည်။ Windows installer ကို ကိုယ်တိုင် run စမ်းသပ်ခြင်းမပြုထားသဖြင့် actual UI/screenshots သည် အသုံးပြုသူ၏ release အလိုက် ကွာနိုင်သည်။ Output များသည် expected examples ဖြစ်သည်။
+```powershell
+dotnet --list-sdks
+dotnet --list-runtimes
+dotnet --version
+dotnet --info
+```
+
+Course root တွင် dotnet --version ကို Run ပါက compatible stable 10.0.xxx ကို ပြသသင့်သည်။ SDK versions များ စက်အလိုက် ကွာနိုင်သည်။
+
+Verification note: Microsoft Learn installation နှင့် SDK configuration လမ်းညွှန်များကို စစ်ဆေးထားသည်။ Visual Studio Installer ကို Windows စက်ပေါ်တွင် ကိုယ်တိုင် Run မစမ်းသပ်ထားပါ။ GUI အမည်၊ layout များသည် release အလိုက် ကွာနိုင်သည်။
 
 ## 2.14 Official References
 
@@ -210,13 +153,13 @@ Verification note: Commands နှင့် JSON configuration ကို Microso
 
 ### 01/10 — Cover
 C# FUNDAMENTALS · CHAPTER 02A
-Development Environment Setup
+Visual Studio & .NET 10 Setup
 C# ရေးဖို့ လိုအပ်တဲ့ Tools တွေ အတူတူ ပြင်ဆင်ကြမယ်။
 
 ### 02/10 — Tools
 .NET 10 SDK — Build / Run / Test
 Visual Studio 2026 — Code ရေးရန် IDE
-PowerShell — Commands အသုံးပြုရန်
+File Explorer / Notepad — workspace ပြင်ဆင်ရန်
 .NET 10 ကို AuthCourse နဲ့ တူညီအောင် သုံးမယ်။
 
 ### 03/10 — System Type
@@ -248,79 +191,53 @@ Install ကို နှိပ်ပါ။
 Visual: Actual install button / start window.
 
 ### 08/10 — Check .NET SDK
-PowerShell ကို အသစ်ဖွင့်ပါ။
-```powershell
-dotnet --list-sdks
-```
-10.0.xxx ပါရင် SDK ထပ်သွင်းဖို့ မလိုပါ။
+Visual Studio Installer → Modify → Individual components.
+.NET 10 development components ကို စစ်ပါ။
+File Explorer မှ sdk folder ကိုလည်း ကြည့်နိုင်သည်။
+Visual: actual installer screenshot.
 
 ### 09/10 — SDK မရှိသေးရင်
 dotnet.microsoft.com/download/dotnet/10.0
-Windows .NET 10 SDK ကို ရွေးပါ။
-စက်အမျိုးအစားအလိုက် x64 / Arm64 ရွေးပါ။
+Windows .NET 10 SDK (x64 / Arm64) ကို Download → Install ပါ။
 Runtime သက်သက် မရွေးပါနဲ့။
-တပ်ဆင်ပြီး PowerShell အသစ်ဖွင့်ပါ။
+Visual: official download page.
 
 ### 10/10 — Check & Next
-```powershell
-dotnet --list-sdks
-```
-Expected: 10.0.xxx
-Visual Studio ဖွင့်နိုင်ပြီး SDK 10 ရှိရင် Part B ဆက်ပါ။
-NEXT: SDK Verification & global.json
+Visual Studio ဖွင့်နိုင်ပြီလား?
+.NET 10 SDK တပ်ဆင်ပြီးပြီလား?
+NEXT: 02B — GUI Workspace Setup
 
 ## 2.16 TikTok Photo Slide Content — Part B
 
 ### 01/10 — Cover
-C# FUNDAMENTALS · CHAPTER 02B
-SDK Verification & Configuration
-.NET 10 ကို Course တစ်လျှောက် အသုံးပြုနိုင်အောင် ပြင်ဆင်မယ်။
+CHAPTER 02B — GUI Workspace Setup
+Command မရိုက်ဘဲ C# ရေးဖို့ ပြင်ဆင်မယ်။
 
-### 02/10 — Check Installed SDKs
-PowerShell အသစ်ဖွင့်ပါ။
-```powershell
-dotnet --list-sdks
-dotnet --list-runtimes
-```
-SDK နဲ့ Runtime စာရင်းတွေကို စစ်ပါ။
+### 02/10 — Open Visual Studio
+Start Menu → Visual Studio 2026.
+Visual: Start Window.
 
-### 03/10 — Check Active SDK
-```powershell
-dotnet --version
-dotnet --info
-```
---version = ရွေးချယ်ထားတဲ့ SDK
---info = စက်နဲ့ .NET အချက်အလက်
-11.0.xxx ပြရင်လည်း 10 ကို ဖျက်စရာမလိုပါ။
+### 03/10 — Know the Start Window
+Create a new project — အသစ်ဆောက်ရန်။
+Open a project or solution — ရှိပြီးသား ဖွင့်ရန်။
+Git Clone လုပ်ရန် မလိုပါ။
+Visual: highlight two buttons.
 
-### 04/10 — Create Workspace
-PowerShell တွင် တစ်ကြောင်းစီ Run ပါ။
-```powershell
-cd ([Environment]::GetFolderPath(
-  'MyDocuments'))
-mkdir AetherCode.CSharpFundamental
-cd AetherCode.CSharpFundamental
-```
-Folder ရှိပြီးသားဆို mkdir ကျော်ပါ။ Repo clone ရှိရင် root ကို ဝင်ပါ။
+### 04/10 — Open File Explorer
+Documents သို့မဟုတ် မိမိ Project သိမ်းမည့် folder ကို ဖွင့်ပါ။
 
-### 05/10 — Confirm Folder
-```powershell
-Get-Location
-```
-AetherCode.CSharpFundamental Folder ထဲ ရောက်နေကြောင်း စစ်ပါ။
-ဒီ Folder က Course root ဖြစ်ပါတယ်။
+### 05/10 — Create Course Folder
+Right-click → New → Folder.
+AetherCode.CSharpFundamental ဟု အမည်ပေးပါ။
+ရှိပြီးသားဆို ကျော်ပါ။
+Visual: folder creation.
 
-### 06/10 — Create global.json
-Root folder ထဲမှာ Run ပါ။
-```powershell
-dotnet new globaljson `
-  --sdk-version 10.0.100 `
-  --roll-forward latestFeature
-```
-PowerShell line continuation အတွက် backtick ကို သုံးထားပါတယ်။ global.json ရှိပြီးသားဆို ဖိုင်ကိုသာ စစ်ပါ။
+### 06/10 — Create src Folder
+Course root ထဲမှာ src ဟု Folder အသစ်တစ်ခု ဖန်တီးပါ။
+Visual: folder tree.
 
-### 07/10 — Edit global.json
-Text Editor ဖြင့် ဖွင့်ပြီး Save ပါ။
+### 07/10 — Prepare global.json
+Notepad ဖွင့်ပါ။ GitHub မှ global.json စာသားကို ကူးထည့်ပါ။
 ```json
 {
   "sdk": {
@@ -330,29 +247,26 @@ Text Editor ဖြင့် ဖွင့်ပြီး Save ပါ။
   }
 }
 ```
-Visual: Code panel, exact file name.
 
-### 08/10 — Understand the Settings
-version — အနိမ့်ဆုံး SDK baseline
-latestFeature — လိုက်ဖက်တဲ့ 10.0 SDK အသစ်ကို သုံးနိုင်တယ်။
-allowPrerelease: false — Preview SDK မသုံးဘူး။
-.NET 11 သို့ မပြောင်းဘူး။
+### 08/10 — Save File
+File → Save As.
+Location: Course root.
+File name: global.json.
+Save as type: All files (*.*).
+Encoding: UTF-8.
+Visual: actual Save As dialog.
 
-### 09/10 — Verify
-Root folder ထဲမှာ Run ပါ။
-```powershell
-dotnet --version
-```
-Expected example: 10.0.405
-10.0.xxx ဆိုရင် အဆင်ပြေပြီ။
-မတွေ့ရင် SDK နဲ့ folder ကို ပြန်စစ်ပါ။
+### 09/10 — Verify Folder
+File Explorer → View → Show → File name extensions.
+global.json.txt မဖြစ်ပါစေနဲ့။
+Course root တွင် global.json နဲ့ src/ ရှိရမယ်။
 
 ### 10/10 — Ready to Code
 Visual Studio ✓
 .NET 10 SDK ✓
 Course Folder ✓
 global.json ✓
-NEXT: Chapter 03 — Your First Console Application
+NEXT: Chapter 03 — Create Your First Console App with Visual Studio.
 Full lesson: GitHub
 
 ## 2.17 TikTok Captions
@@ -372,7 +286,7 @@ https://github.com/TunLinAung123/AetherCode.CSharpFundamental/blob/main/docs/02-
 
 C# Fundamentals — Chapter 02B 💻
 
-.NET SDK Version စစ်ဆေးတာ၊ Course Folder ဖန်တီးတာနဲ့ global.json ပြင်ဆင်တာကို လက်တွေ့လိုက်လုပ်ကြမယ်။ .NET 11 ရှိပြီးသားဆိုလည်း .NET 10 ကို တွဲသုံးနိုင်ပါတယ်။
+Visual Studio Start Window၊ File Explorer နဲ့ Notepad သုံးပြီး Course Folder နဲ့ global.json ပြင်ဆင်ကြမယ်။ CLI မသိလည်း Slide အတိုင်း လိုက်လုပ်နိုင်ပါတယ်။
 
 သင်ခန်းစာအပြည့်အစုံ (အခမဲ့):
 https://github.com/TunLinAung123/AetherCode.CSharpFundamental/blob/main/docs/02-Chapter%202.md

@@ -145,7 +145,7 @@ Console.WriteLine(total);
 | `int total = unitPrice * quantity;` | တန်ဖိုးနှစ်ခုကို မြှောက်ပြီး ရလဒ်သိမ်းသည်။ |
 | `Console.WriteLine(total);` | ရလဒ်ကို Console တွင် ပြသသည်။ |
 
-ဒီနမူနာမှာ Input ကို Code အတွင်း သတ်မှတ်ထားသည်။ User က Keyboard ဖြင့် Input ထည့်နိုင်သည့် Program ကို Chapter 7 တွင် လေ့လာမည်။ ယခု C# Syntax အားလုံးကို မှတ်သားရန် မလိုပါ။ Chapter 2 တွင် Environment ပြင်ဆင်ပြီး Chapter 3 မှစ၍ Program.cs အတွင်း ကိုယ်တိုင်ရေး၍ Run လုပ်မည်။
+ဒီနမူနာမှာ Input ကို Code အတွင်း သတ်မှတ်ထားသည်။ User က Keyboard ဖြင့် Input ထည့်နိုင်သည့် Program ကို Chapter 7 တွင် လေ့လာမည်။ ယခု C# Syntax အားလုံးကို မှတ်သားရန် မလိုပါ။ Chapter 2 တွင် Environment ပြင်ဆင်ပြီး Chapter 3 မှစ၍ Visual Studio GUI ဖြင့် Project တည်ဆောက်ကာ Program.cs အတွင်း ကိုယ်တိုင်ရေး၍ Run လုပ်မည်။ CLI မသိလည်း လိုက်လုပ်နိုင်သည်။
 
 **Verification note:** ဤအခန်းအတွက် ဥပမာကို C# syntax နှင့် arithmetic အရ ပြန်လည်စစ်ဆေးထားသော်လည်း .NET SDK ဖြင့် Build / Run မစမ်းသပ်ထားပါ။ ဤဥပမာသည် သတ်မှတ်ထားသော ကိန်းပြည့် MMK တန်ဖိုးများအတွက်သာ ဖြစ်သည်။ လက်တွေ့ငွေကြေးတွက်ချက်မှုအတွက် decimal၊ rounding၊ range နှင့် input validation တို့ကို သီးခြားစဉ်းစားရမည်။
 
@@ -356,7 +356,7 @@ Expected output: `4500`
 
 အခု Syntax မှတ်ဖို့ မလိုသေးပါ။
 
-Chapter 3 မှာ Program.cs ထဲ လိုက်ရေးပြီး Run မယ်။
+Chapter 3 မှာ Visual Studio နဲ့ Program.cs ထဲ လိုက်ရေးပြီး Run မယ်။
 
 Visual: Code as selectable text in design editor. Do not simulate a verified terminal run.
 

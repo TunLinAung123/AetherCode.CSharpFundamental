@@ -11,7 +11,7 @@ Chapter 2 တွင် ပြင်ဆင်ခဲ့သော .NET 10 SDK၊ Vi
 ## 3.2 Learning Objectives
 
 - Solution၊ Project နှင့် Source Code တို့၏ တာဝန်ကို ခွဲခြားနိုင်ရန်။
-- .NET CLI ဖြင့် Solution နှင့် Console Project တည်ဆောက်နိုင်ရန်။
+- Visual Studio GUI ဖြင့် Solution နှင့် Console Project တည်ဆောက်နိုင်ရန်။
 - .slnx၊ .csproj၊ Program.cs နှင့် global.json တို့ကို နားလည်ရန်။
 - Top-level Statements နှင့် Main Method တို့ကို ခွဲခြားနိုင်ရန်။
 - Code ရေးသားပြီး Build၊ Run နှင့် Expected Output စစ်ဆေးနိုင်ရန်။
@@ -24,71 +24,38 @@ Chapter 2 တွင် ပြင်ဆင်ခဲ့သော .NET 10 SDK၊ Vi
 | Project | Source Files၊ Dependencies၊ Target Framework နှင့် Build Settings စီမံခြင်း |
 | Source Code | Application Logic ရေးသားခြင်း |
 
-.NET 10 တွင် dotnet new sln က .slnx XML-based solution ကို default အဖြစ် ဖန်တီးသည်။ AuthCourse နှင့် တူညီသော src/ structure ကို အသုံးပြုမည်။
+Course reference သည် .slnx XML-based solution နှင့် AuthCourse ပုံစံ src/ structure ကို အသုံးပြုသည်။ Visual Studio setting အလိုက် .sln ဖိုင် ရနိုင်ပြီး အောက်တွင် နှစ်မျိုးလုံးကို ဖွင့်နိုင်ပုံ ရှင်းပြထားသည်။
 
-## 3.4 Part A — Solution နှင့် Console Project တည်ဆောက်ခြင်း
+## 3.4 Part A — Visual Studio GUI ဖြင့် Solution နှင့် Project တည်ဆောက်ခြင်း
 
-### Step 1 — Workspace စစ်ဆေးခြင်း
+### Step 1 — Workspace စစ်ပါ
 
-Chapter 2 တွင် ဖန်တီးခဲ့သော AetherCode.CSharpFundamental root folder ကို File Explorer တွင် ဖွင့်ပြီး ထိုနေရာမှ PowerShell ဖွင့်ပါ။
+Chapter 2 တွင် ဖန်တီးထားသော AetherCode.CSharpFundamental folder နှင့် src/ folder ရှိကြောင်း File Explorer ဖြင့် စစ်ပါ။ Reference ZIP ကို Extract လုပ်ပြီး Solution ရှိသူများသည် ထပ်မဖန်တီးဘဲ .slnx ကို ဖွင့်၍ Section 3.7 သို့ ဆက်နိုင်သည်။ ကိုယ်တိုင် ဖန်တီးလေ့ကျင့်လိုသူများသည် အောက်ပါအတိုင်း ဆောင်ရွက်ပါ။
 
-```powershell
-Get-Location
-dotnet --version
-```
+### Step 2 — Blank Solution ဖန်တီးပါ
 
-10.0.xxx ပြသကြောင်းနှင့် global.json root တွင်ရှိကြောင်း စစ်ပါ။ Course repository ကို clone/download လုပ်ထားပြီး Solution နှင့် Project ရှိနေပါက Step 2–4 ကို ထပ်မလုပ်ဘဲ Step 5 သို့ သွားပါ။ ဖိုင်တစ်ခုချင်း ရှိပြီးသားဖြစ်ပါက သက်ဆိုင်ရာ ဖန်တီးသည့် command ကို ကျော်ပါ။ --force မသုံးပါနှင့်။
+Visual Studio → Create a new project → Search: Blank Solution → Next.
+Solution name: CSharpFundamental.
+Location: Chapter 2 မှ workspace ကို ရွေးပါ။ Visual Studio က solution name ဖြင့် subfolder ထပ်ဖန်တီးနိုင်သည်။ Create ပြီး File Explorer မှ .slnx သို့မဟုတ် .sln ရှိသည့် actual solution root ကို စစ်ပါ။ Solution root မှာ global.json နှင့် src/ ရှိရမည်။ မရှိပါက Chapter 2 အတိုင်း global.json ကို copy/save လုပ်၍ src folder ဖန်တီးပါ။ Workspace နှင့် solution root တူရန် မဖြစ်မနေ မလိုပါ။
 
-### Step 2 — Solution ဖန်တီးခြင်း
+Solution format ကို .sln ရရှိလျှင်လည်း လေ့ကျင့်နိုင်သည်။ Visual Studio တွင် SLNX ပြောင်းရန် command/menu ရှိသည့် version များ၌ Solution node ၏ context menu မှ သက်ဆိုင်ရာ Save/Migrate as SLNX ကို ရွေးနိုင်သည်။ Course repository တွင် .slnx ကို သီးခြားထားရှိပြီး beginner အနေဖြင့် format ပြောင်းရန် မလိုအပ်ပါ။
 
-Root folder တွင် Run ပါ။
+### Step 3 — Console Project ထည့်ပါ
 
-```powershell
-dotnet new sln -n CSharpFundamental
-```
+Solution Explorer → Solution node ကို Right-click → Add → New Project.
+Search: Console App. C# အမျိုးအစားနှင့် modern .NET template ကို ရွေးပါ။ Console App (.NET Framework) ကို မရွေးပါနှင့်။
+Next → Project name: CSharpFundamental.Console.
+Location: actual solution root ထဲက src folder ကို Browse ဖြင့် ရွေးပါ။
+Next → Framework: .NET 10.0 (Long Term Support).
+Do not use top-level statements အမှန်ခြစ် မထားပါနှင့်။ Create ကိုနှိပ်ပါ။
 
-CSharpFundamental.slnx ဖိုင် ပေါ်လာမည်။
+### Step 4 — Solution Folder (Optional)
 
-### Step 3 — Console Project ဖန်တီးခြင်း
+Solution Explorer မှာ project ပေါ်လာမည်။ Reference နှင့်တူစေရန် Solution node → Add → New Solution Folder → src ဟု အမည်ပေးပြီး project node ကို src solution folder ထဲ drag လုပ်နိုင်သည်။ Solution Folder သည် IDE အတွင်း အုပ်စုဖွဲ့ရန်ဖြစ်ပြီး disk ရှိ project folder ကို မရွှေ့ပေးပါ။ Disk path ကို Step 3 မှာ သတ်မှတ်ထားရမည်။
 
-Root folder တွင် ဆက်လက် Run ပါ။
+### Step 5 — Project စစ်ဆေးပါ
 
-```powershell
-dotnet new console -n CSharpFundamental.Console -o src/CSharpFundamental.Console -f net10.0
-```
-
-| Option | အဓိပ္ပါယ် |
-| --- | --- |
-| console | Console Application template |
-| -n | Project name |
-| -o | Output folder |
-| -f | Target Framework |
-
-Project နှင့် Program.cs ကို src/CSharpFundamental.Console ထဲတွင် ဖန်တီးပေးမည်။ Restore လုပ်စဉ် အင်တာနက် သို့မဟုတ် NuGet source လိုအပ်နိုင်သည်။
-
-### Step 4 — Solution ထဲ Project ထည့်ခြင်း
-
-Root folder မှ Run ပါ။
-
-```powershell
-dotnet sln CSharpFundamental.slnx add src/CSharpFundamental.Console
-```
-
-Project directory ထဲတွင် .csproj တစ်ခုသာ ရှိသဖြင့် directory path ကို အသုံးပြုနိုင်သည်။
-
-### Step 5 — Project စာရင်းစစ်ခြင်း
-
-```powershell
-dotnet sln CSharpFundamental.slnx list
-```
-
-Expected project path —
-
-```text
-src/CSharpFundamental.Console/CSharpFundamental.Console.csproj
-```
-
-Path separator သည် OS အလိုက် ကွာနိုင်သည်။
+Solution Explorer မှ project ကို Right-click → Edit Project File ဖြင့် TargetFramework သည် net10.0 ဖြစ်ကြောင်း စစ်ပါ။ File Explorer မှ actual root/src/CSharpFundamental.Console/Program.cs ရှိကြောင်း စစ်ပါ။ Project တစ်ခုသာ ရှိပါက startup project အဖြစ် အလိုအလျောက် ရွေးထားနိုင်သည်။ မဟုတ်ပါက project ကို Right-click → Set as Startup Project. File → Save All လုပ်ပါ။
 
 ## 3.5 File Structure
 
@@ -162,11 +129,7 @@ C# သည် case-sensitive ဖြစ်သောကြောင့် Console �
 
 ### Step 3 — Build
 
-PowerShell ကို Course root တွင် ပြန်ဖွင့်ပြီး —
-
-```powershell
-dotnet build CSharpFundamental.slnx
-```
+Visual Studio menu → Build → Build Solution ကို ရွေးပါ။ View → Output (Show output from: Build) နှင့် Error List မှ ရလဒ်ကို စစ်ပါ။
 
 Build သည် source code ကို compile လုပ်ပြီး application artifacts ထုတ်ပေးသည်။ Syntax မှားပါက compiler diagnostics ပြမည်။ Restore လိုအပ်လျှင် ပုံမှန်အားဖြင့် အလိုအလျောက် ဆောင်ရွက်ပေးသည်။
 
@@ -174,9 +137,7 @@ Expected: Build succeeded (0 Error(s)).
 
 ### Step 4 — Run
 
-```powershell
-dotnet run --project src/CSharpFundamental.Console
-```
+Visual Studio → Debug → Start Without Debugging (Ctrl + F5) ကို ရွေးပါ။ Toolbar ရှိ Start button (F5) ဖြင့်လည်း Debug mode မှာ Run နိုင်သည်။
 
 Expected output —
 
@@ -196,7 +157,7 @@ Console.WriteLine("Welcome to AetherCode Academy.");
 Console.WriteLine("Learn. Build. Engineer.");
 ```
 
-Save ပြီး dotnet run command ကို ပြန်သုံးပါ။
+Save ပြီး Debug → Start Without Debugging ကို ပြန်ရွေးပါ။
 
 Expected output —
 
@@ -230,7 +191,7 @@ Top-level Statements သည် Project တစ်ခုတွင် file တစ�
 
 ## 3.9 Build နှင့် Run ကွာခြားချက်
 
-Build သည် Code ကို စစ်ဆေးပြီး executable artifacts ထုတ်ပေးခြင်း၊ Run သည် Application ကို အလုပ်လုပ်စေခြင်း ဖြစ်သည်။ dotnet run သည် ပုံမှန်အားဖြင့် လိုအပ်သော restore နှင့် build ကိုလည်း လုပ်ပေးသည်။ Build အောင်မြင်ခြင်းတစ်ခုတည်းဖြင့် Business Logic မှန်ကန်မှုကို အာမခံမပေးနိုင်ပါ။
+Build သည် Code ကို စစ်ဆေးပြီး executable artifacts ထုတ်ပေးခြင်း၊ Run သည် Application ကို အလုပ်လုပ်စေခြင်း ဖြစ်သည်။ Visual Studio မှ Run လုပ်ရာတွင် လိုအပ်ပါက build ပြုလုပ်ပေးသည်။ Build အောင်မြင်ခြင်းတစ်ခုတည်းဖြင့် Business Logic မှန်ကန်မှုကို အာမခံမပေးနိုင်ပါ။
 
 ## 3.10 Common Mistakes
 
@@ -240,7 +201,7 @@ Build သည် Code ကို စစ်ဆေးပြီး executable artifac
 | Project already exists | အသစ်ထပ်ဖန်တီးမည့်အစား ရှိပြီးသားဖိုင်ကို ဖွင့်ပါ |
 | CS1002 ; expected | Statement အဆုံး semicolon ထည့်ပါ |
 | CS0103 name does not exist | Console စာလုံးအကြီးအသေးနှင့် အမည်စစ်ပါ |
-| Couldn't find a project | Root မှ dotnet run --project src/CSharpFundamental.Console သုံးပါ |
+| Start မရ / Project မမှန် | Solution Explorer တွင် Console project ကို Set as Startup Project လုပ်ပါ |
 | Output မပြောင်း | Program.cs ကို Save လုပ်ပြီး ပြန် Run ပါ |
 
 ## 3.11 Exercises
@@ -262,9 +223,25 @@ Build သည် Code ကို စစ်ဆေးပြီး executable artifac
 
 Solution သည် Project များကို စုစည်းပြီး Project file သည် Build Settings ကို သတ်မှတ်သည်။ Program.cs သည် Application Logic ရေးသားရန်ဖြစ်သည်။ ယခု ပထမဆုံး Console Application ကို တည်ဆောက်နိုင်ပြီဖြစ်၍ Chapter 4 တွင် Variables၊ Constants နှင့် Data Types ကို ဆက်လေ့လာမည်။
 
-Verification note: Commands နှင့် syntax ကို Microsoft Learn documentation နှင့် တိုက်ဆိုင်စစ်ဆေးထားသည်။ လက်ရှိရေးသားသည့် environment တွင် .NET SDK မရှိသဖြင့် actual Build/Run မစမ်းသပ်နိုင်ပါ။ Output များသည် expected output ဖြစ်သည်။
+Verification note: Visual Studio GUI လမ်းညွှန်နှင့် C# syntax ကို Microsoft Learn နှင့် စစ်ဆေးထားသည်။ Windows Visual Studio ကို ကိုယ်တိုင်ဖွင့်၍ Build/Run မစမ်းသပ်ထားပါ။ Output များသည် expected output ဖြစ်ပြီး screenshot များကို လက်တွေ့စက်မှ ယူရန် လိုသည်။
+
+### Optional CLI Reference — လိုက်လုပ်ရန် မလိုပါ
+
+အောက်ပါ commands သည် GUI workflow နှင့် သီးခြား alternative ဖြစ်သည်။ Project ရှိပြီးသားဆို creation commands မသုံးပါနှင့်။
+
+```powershell
+dotnet new sln -n CSharpFundamental
+dotnet new console -n CSharpFundamental.Console -o src/CSharpFundamental.Console -f net10.0
+dotnet sln CSharpFundamental.slnx add src/CSharpFundamental.Console
+dotnet build CSharpFundamental.slnx
+dotnet run --project src/CSharpFundamental.Console
+```
 
 ## 3.14 Official References
+
+- [Create a .NET console application in Visual Studio](https://learn.microsoft.com/dotnet/core/tutorials/with-visual-studio)
+- [Visual Studio projects and solutions](https://learn.microsoft.com/visualstudio/get-started/tutorial-projects-solutions)
+- [Create a new project](https://learn.microsoft.com/visualstudio/ide/create-new-project)
 
 - [dotnet new templates](https://learn.microsoft.com/dotnet/core/tools/dotnet-new-sdk-templates)
 - [dotnet sln](https://learn.microsoft.com/dotnet/core/tools/dotnet-sln)
@@ -278,80 +255,65 @@ Verification note: Commands နှင့် syntax ကို Microsoft Learn doc
 
 ## 3.15 TikTok Photo Slide — Part A
 
-Design: 1080 × 1920, navy/cyan, AetherCode logo, Chapter 03A, 10 slides. Commands ကို editable text ဖြင့် ရေးပါ။ ရှည်သော command များကို PowerShell backtick ဖြင့် ခွဲထားသည်။ backtick နောက်တွင် space မထည့်ပါနှင့်။ Actual IDE screenshot ကို ကိုယ်တိုင်ဖမ်းယူပါ။
+Design: 1080 × 1920, navy/cyan, AetherCode logo, Chapter 03A, 10 slides. Actual Visual Studio screenshots ကို crop လုပ်၍ click လုပ်ရမည့် UI ကို highlight ပါ။ Code ကို editable text ဖြင့် ရေးပါ။
 
 ### 01/10 — Cover
 C# FUNDAMENTALS · CHAPTER 03A
 Your First Console Application
-Solution နဲ့ Project ကို အတူတူ ဆောက်ကြမယ်။
+Visual Studio နဲ့ Project ဆောက်ကြမယ်။
 
-### 02/10 — Solution vs Project
-Solution — Project တွေကို စုစည်းတယ်။
-Project — Source Code နဲ့ Build Settings ကို စီမံတယ်။
-Program.cs — Logic ရေးတဲ့ File။
-Visual: Solution → Project → Program.cs.
+### 02/10 — Open Visual Studio
+Create a new project ကို နှိပ်ပါ။
+Visual: actual start window.
 
-### 03/10 — Check Workspace
-Chapter 2 က Course Folder ထဲ PowerShell ဖွင့်ပါ။
-```powershell
-Get-Location
-dotnet --version
-```
-10.0.xxx ပြရမယ်။ Repo မှာ Project ရှိပြီးသားဆို Slide 07 ကနေ ဆက်ပါ။
+### 03/10 — Blank Solution
+Search: Blank Solution → Next.
+Visual: template selection.
 
-### 04/10 — Create Solution
-```powershell
-dotnet new sln -n CSharpFundamental
-```
-CSharpFundamental.slnx ပေါ်လာမယ်။
-.NET 10 ရဲ့ default solution format က SLNX ဖြစ်ပါတယ်။
+### 04/10 — Configure Solution
+Name: CSharpFundamental.
+Location: Chapter 2 workspace.
+Create ကိုနှိပ်ပါ။
+Visual: configure dialog.
 
-### 05/10 — Create Console Project
-Root folder မှ command တစ်ခုအဖြစ် Run ပါ။
-```powershell
-dotnet new console `
-  -n CSharpFundamental.Console `
-  -o src/CSharpFundamental.Console `
-  -f net10.0
-```
-Project ရှိပြီးသားဆို ကျော်ပါ။
+### 05/10 — Check Actual Root
+File Explorer မှ solution file ရှိရာ root ကို စစ်ပါ။
+global.json နဲ့ src/ ကို actual solution root မှာ ထားပါ။
+Visual: actual folder tree.
 
-### 06/10 — Add Project
-```powershell
-dotnet sln CSharpFundamental.slnx `
-  add src/CSharpFundamental.Console
-```
-Solution ထဲ Console Project ထည့်တာပါ။
+### 06/10 — Add Console Project
+Solution Explorer → Solution node Right-click → Add → New Project.
+Search: Console App (C#).
+.NET Framework template မရွေးပါနဲ့။
+Visual: context menu + template.
 
-### 07/10 — Verify Project
-```powershell
-dotnet sln CSharpFundamental.slnx list
-```
-Expected: CSharpFundamental.Console.csproj ပါတဲ့ project path.
+### 07/10 — Configure Project
+Project name: CSharpFundamental.Console.
+Location: solution root ထဲက src/.
+Next.
+Visual: configure dialog.
 
-### 08/10 — Folder Structure
-Root
-  CSharpFundamental.slnx
-  global.json
-  src/
-    CSharpFundamental.Console/
-      CSharpFundamental.Console.csproj
-      Program.cs
-Visual: folder tree; wrap long filenames visually without altering them.
+### 08/10 — Select Framework
+Framework: .NET 10.0 (Long Term Support).
+Do not use top-level statements ကို အမှန်မခြစ်ပါနဲ့။
+Create.
+Visual: additional information screen.
 
-### 09/10 — Check Framework
-.csproj ဖိုင်ကို ဖွင့်ကြည့်ပါ။
+### 09/10 — Verify Project
+Solution Explorer → Console project → Program.cs.
+Right-click project → Edit Project File.
 ```xml
 <TargetFramework>net10.0</TargetFramework>
 ```
-ဒီစာကြောင်းက .NET 10 target ဖြစ်ကြောင်း ပြပါတယ်။ ဖိုင်အပြည့်အစုံကို GitHub မှာ ကြည့်နိုင်ပါတယ်။
+Visual: project tree, code inset.
 
-### 10/10 — Ready for Coding
+### 10/10 — Ready to Code
 Solution ✓
 Console Project ✓
-.NET 10 Target ✓
-CSharpFundamental.slnx ကို Visual Studio နဲ့ ဖွင့်ပါ။
-NEXT: Chapter 03B — Write & Run C# Code
+.NET 10 ✓
+Program.cs ✓
+NEXT: 03B — Write & Run C# Code
+Reference ZIP ရှိသူများသည် project ထပ်မဆောက်ဘဲ .slnx ဖွင့်နိုင်ပါသည်။
 
 ## 3.16 TikTok Photo Slide — Part B
 
@@ -380,21 +342,15 @@ WriteLine — စာသားထုတ်တဲ့ Method
 စာလုံးအကြီးအသေး မှန်ပါစေ။
 
 ### 05/10 — Build
-Root folder မှ Run ပါ။
-```powershell
-dotnet build CSharpFundamental.slnx
-```
+Visual Studio → Build → Build Solution.
+View → Output → Build.
 Expected: Build succeeded.
-Build က Code ကို compile လုပ်ပါတယ်။
+Visual: actual Build menu / Output.
 
 ### 06/10 — Run
-```powershell
-dotnet run `
-  --project src/CSharpFundamental.Console
-```
-Expected output:
-Hello, C#!
-Visual Studio: Ctrl + F5 ဖြင့်လည်း Run နိုင်သည်။
+Debug → Start Without Debugging (Ctrl + F5).
+Expected output: Hello, C#!
+Visual: actual Debug menu + console output.
 
 ### 07/10 — Add More Lines
 Program.cs အားလုံးကို အစားထိုးပါ။
@@ -403,7 +359,7 @@ Console.WriteLine("Hello, C#!");
 Console.WriteLine("Welcome to AetherCode Academy.");
 Console.WriteLine("Learn. Build. Engineer.");
 ```
-Save ပြီး Slide 06 က Run command ကို ပြန်သုံးပါ။
+Save ပြီး Slide 06 က Debug → Start Without Debugging ကို ပြန်ရွေးပါ။
 
 ### 08/10 — Verify Output
 ```text
@@ -419,7 +375,7 @@ Top-level statements မှာ Main ကို compiler က စီစဉ်ပေ
 ```csharp
 Console.WriteLine("Hello")
 ```
-Build လုပ်ကြည့်ပါ။ Semicolon ပျောက်နေပါတယ်။
+Build → Build Solution လုပ်ကြည့်ပါ။ Error List မှာ semicolon ပျောက်နေကြောင်း စစ်ပါ။
 ```csharp
 Console.WriteLine("Hello");
 ```
@@ -427,7 +383,7 @@ Console.WriteLine("Hello");
 
 ### 10/10 — Try It Yourself
 ကိုယ့်နာမည်နဲ့ မြို့အမည်ကို Console မှာ နှစ်ကြောင်း ထုတ်ပါ။
-Save → Build → Run → Check
+Save → Build Solution → Start Without Debugging → Check
 NEXT: Chapter 04 — Variables & Data Types
 Full lesson / source code: GitHub
 
@@ -436,7 +392,7 @@ Full lesson / source code: GitHub
 ### Part A
 C# Fundamentals — Chapter 03A 💻
 
-.NET 10 နဲ့ ပထမဆုံး Console Project ကို တည်ဆောက်ကြမယ်။ Solution၊ Project နဲ့ Program.cs တို့ကို အခြေခံကနေ လေ့လာပြီး Slide အတိုင်း လက်တွေ့လိုက်လုပ်ပါ။
+Visual Studio GUI နဲ့ .NET 10 Console Project ကို တည်ဆောက်ကြမယ်။ Command မရိုက်ဘဲ Slide ထဲက Menu / Button အတိုင်း လက်တွေ့လိုက်လုပ်ပါ။
 
 အခမဲ့ သင်ခန်းစာ:
 https://github.com/TunLinAung123/AetherCode.CSharpFundamental/blob/main/docs/03-Chapter%203.md
