@@ -38,7 +38,7 @@ Visual Studio → Create a new project → Search: Blank Solution → Next.
 Solution name: CSharpFundamental.
 Location: Chapter 2 မှ workspace ကို ရွေးပါ။ Visual Studio က solution name ဖြင့် subfolder ထပ်ဖန်တီးနိုင်သည်။ Create ပြီး File Explorer မှ .slnx သို့မဟုတ် .sln ရှိသည့် actual solution root ကို စစ်ပါ။ Solution root မှာ global.json နှင့် src/ ရှိရမည်။ မရှိပါက Chapter 2 အတိုင်း global.json ကို copy/save လုပ်၍ src folder ဖန်တီးပါ။ Workspace နှင့် solution root တူရန် မဖြစ်မနေ မလိုပါ။
 
-Solution format ကို .sln ရရှိလျှင်လည်း လေ့ကျင့်နိုင်သည်။ Visual Studio တွင် SLNX ပြောင်းရန် command/menu ရှိသည့် version များ၌ Solution node ၏ context menu မှ သက်ဆိုင်ရာ Save/Migrate as SLNX ကို ရွေးနိုင်သည်။ Course repository တွင် .slnx ကို သီးခြားထားရှိပြီး beginner အနေဖြင့် format ပြောင်းရန် မလိုအပ်ပါ။
+Solution format ကို .sln ရရှိလျှင်လည်း လေ့ကျင့်နိုင်သည်။ Course repository တွင် .slnx ကို သီးခြားထားရှိပြီး beginner အနေဖြင့် format ပြောင်းရန် မလိုအပ်ပါ။
 
 ### Step 3 — Console Project ထည့်ပါ
 
@@ -107,7 +107,7 @@ global.json က SDK ရွေးချယ်မှု၊ .csproj က Project Tar
 
 ### Step 1 — Visual Studio တွင် Solution ဖွင့်ခြင်း
 
-File Explorer မှ CSharpFundamental.slnx ကို Visual Studio 2026 ဖြင့် ဖွင့်ပါ။ Solution Explorer ရှိ CSharpFundamental.Console Project အောက်မှ Program.cs ကို ဖွင့်ပါ။
+File Explorer မှ CSharpFundamental.slnx (သို့မဟုတ် ကိုယ်တိုင်ဖန်တီးထားသည့် .sln) ကို Visual Studio 2026 ဖြင့် ဖွင့်ပါ။ Solution Explorer ရှိ CSharpFundamental.Console Project အောက်မှ Program.cs ကို ဖွင့်ပါ။
 
 ### Step 2 — Hello World
 
@@ -145,7 +145,7 @@ Expected output —
 Hello, C#!
 ```
 
-Visual Studio တွင် Startup Project ကို CSharpFundamental.Console အဖြစ် သတ်မှတ်ပြီး Ctrl + F5 ဖြင့်လည်း Run Without Debugging လုပ်နိုင်သည်။ Terminal output တွင် IDE မှ ထပ်ဖြည့်ထားသော စာသားများ ပါနိုင်သည်။
+Startup Project သည် CSharpFundamental.Console ဖြစ်ကြောင်း စစ်ပါ။ Console window တွင် IDE မှ ထပ်ဖြည့်ထားသော စာသားများ ပါနိုင်သည်။
 
 ### Step 5 — စာကြောင်းများ ထပ်ထည့်ခြင်း
 
@@ -367,7 +367,7 @@ Hello, C#!
 Welcome to AetherCode Academy.
 Learn. Build. Engineer.
 ```
-Expected output သုံးကြောင်း။ ကိုယ့် Terminal နဲ့ တိုက်စစ်ပါ။
+Expected output သုံးကြောင်း။ ကိုယ့် Console window နဲ့ တိုက်စစ်ပါ။
 Top-level statements မှာ Main ကို compiler က စီစဉ်ပေးတယ်။
 
 ### 09/10 — Fix Your First Error
